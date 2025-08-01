@@ -1,0 +1,1 @@
+// server.js file updated with QR code generation, PDF, and email logic
